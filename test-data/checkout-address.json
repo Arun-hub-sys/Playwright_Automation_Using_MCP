@@ -1,0 +1,12 @@
+{
+  "firstName": "Automation",
+  "lastName": "Tester",
+  "country": "United States",
+  "state": "California",
+  "city": "Testville",
+  "address": "100 Test Lane",
+  "address2": "Unit 1",
+  "postalCode": "90210",
+  "phone": "5550100",
+  "fax": "5550101"
+}

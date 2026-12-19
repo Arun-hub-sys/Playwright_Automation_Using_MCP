@@ -1,0 +1,12 @@
+
+# Playwright
+node_modules/
+env/.env
+/test-results/*
+/reports/*
+!/reports/.gitkeep
+!/test-results/.gitkeep
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
